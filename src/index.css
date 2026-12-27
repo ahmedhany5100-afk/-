@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+  --font-display: "Amiri", Georgia, serif;
+  --font-quran: "Amiri Quran", "Amiri", serif;
+  --color-emerald-deep: #083B2C;
+  --color-emerald-mid: #0F5440;
+  --color-emerald-soft: #E6F0EC;
+  --color-gold-warm: #C59B43;
+  --color-gold-bright: #E6C77A;
+  --color-cream-canvas: #F6F1E6;
+  --color-cream-card: #FFFDF8;
+  --color-ink-primary: #14251E;
+  --color-ink-muted: #4C5F57;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F1E6;
+    color: #14251E;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #EEF5F1;
+    background-image:
+      radial-gradient(ellipse at top center, rgba(16, 122, 86, 0.14), transparent 52%),
+      radial-gradient(ellipse at bottom left, rgba(217, 177, 85, 0.18), transparent 48%),
+      radial-gradient(ellipse at top left, rgba(217, 177, 85, 0.1), transparent 40%),
+      radial-gradient(rgba(197, 155, 67, 0.1) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+  }
+
+  .font-quran {
+    font-family: var(--font-quran);
+    line-height: 2.35;
+    letter-spacing: 0;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Luxurious parchment Mushaf surface */
+.mushaf-parchment {
+  background:
+    radial-gradient(circle at 50% 45%, #FFFDF7 0%, #FBF3E1 62%, #F1E4C8 100%);
+  box-shadow:
+    0 12px 40px rgba(8, 59, 44, 0.14),
+    inset 0 0 80px rgba(197, 155, 67, 0.16);
+}
+
+/* Deep velvet emerald patterned surface for gift & story cards */
+.emerald-velvet {
+  background:
+    radial-gradient(circle at 50% 25%, #176A51 0%, #0C4B38 48%, #05261C 100%);
+  background-blend-mode: normal;
+}
+
+/* Primary luminous emerald-gold glowing card surface */
+.luminous-emerald {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(245, 214, 128, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 18% 88%, rgba(45, 190, 130, 0.2) 0%, transparent 48%),
+    linear-gradient(145deg, #106A4E 0%, #0B4A38 52%, #062C21 100%);
+  box-shadow:
+    0 14px 36px rgba(6, 44, 33, 0.28),
+    inset 0 1px 1px rgba(255, 240, 190, 0.35);
+}
+
+/* Compact quick-access emerald-gold luminous tile */
+.emerald-gold-tile {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 214, 128, 0.22) 0%, transparent 55%),
+    linear-gradient(155deg, #127053 0%, #0A4635 60%, #062C21 100%);
+  box-shadow:
+    0 10px 24px rgba(6, 44, 33, 0.22),
+    inset 0 1px 1px rgba(255, 240, 190, 0.38);
+}
+
+.gold-embossed-text {
+  background: linear-gradient(180deg, #FFF5CF 0%, #E7C46C 40%, #C79634 74%, #946619 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
+}
+
+.gold-metallic-btn {
+  background: linear-gradient(180deg, #F6E09E 0%, #D9B155 48%, #A67926 100%);
+  box-shadow:
+    0 6px 18px rgba(166, 121, 38, 0.35),
+    inset 0 1px 1px rgba(255, 250, 224, 0.85),
+    inset 0 -2px 4px rgba(105, 70, 14, 0.4);
+}
+
+.emerald-raised-btn {
+  background: linear-gradient(180deg, #167558 0%, #0D4F3B 60%, #073325 100%);
+  box-shadow:
+    0 8px 22px rgba(7, 51, 37, 0.4),
+    inset 0 1px 1px rgba(194, 240, 222, 0.4),
+    inset 0 -3px 6px rgba(3, 25, 18, 0.55);
+}
+
+/* Metallic shiny sweep for challenge cards */
+.card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+.card-sheen::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    115deg,
+    transparent 36%,
+    rgba(255, 255, 255, 0.28) 49%,
+    rgba(255, 255, 255, 0.08) 56%,
+    transparent 68%
+  );
+  transform: translateX(120%);
+  animation: sheenSweep 6.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes sheenSweep {
+  0%, 72% {
+    transform: translateX(120%);
+  }
+  100% {
+    transform: translateX(-120%);
+  }
+}
+
+/* Gentle appear/fade pulse for PWA install prompt until user taps */
+.install-fade-pulse {
+  animation: installFadePulse 2.4s ease-in-out infinite;
+}
+
+@keyframes installFadePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 8px 24px rgba(22, 163, 74, 0.38);
+  }
+  50% {
+    opacity: 0.42;
+    transform: scale(0.96);
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.14);
+  }
+}
+
+/* Tactile 3D metallic plaque shadow */
+.plaque-shadow {
+  box-shadow:
+    0 12px 28px rgba(8, 59, 44, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(11, 74, 56, 0.24);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(11, 74, 56, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

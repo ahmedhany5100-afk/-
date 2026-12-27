@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>آفاق السيرة — المصحف ومواقيت الصلاة والأذكار أوفلاين</title>
+    <meta name="description" content="آفاق السيرة تطبيق إسلامي شامل يعمل أوفلاين: المصحف الشريف بالخط العثماني والتفسير مع الاستماع، مواقيت الصلاة والأذان، بوصلة القبلة ثلاثية الأبعاد، أكثر من 100 قارئ، السبحة الإلكترونية، الأذكار الصحيحة، قصص الأنبياء بصوت هادئ، وكروت إهداء وصدقة جارية." />
+    <meta name="keywords" content="آفاق السيرة, القرآن الكريم أوفلاين, المصحف العثماني, مواقيت الصلاة, الأذان, اتجاه القبلة, بوصلة القبلة, أذكار الصباح والمساء, سبحة إلكترونية, قصص الأنبياء, أدعية الأنبياء, قراء القرآن, إذاعة القرآن الكريم, كروت صدقة جارية" />
+    <meta name="author" content="Ahmed abohany" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:site_name" content="آفاق السيرة" />
+    <meta property="og:title" content="آفاق السيرة — رفيقك الإسلامي اليومي أوفلاين" />
+    <meta property="og:description" content="المصحف الشريف بالخط العثماني والتفسير، مواقيت الصلاة والأذان، بوصلة القبلة 3D، السبحة، أكثر من 100 قارئ، الأذكار، أدعية وقصص الأنبياء بصوت هادئ، وكروت إهداء فاخرة." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="آفاق السيرة — تطبيق إسلامي شامل أوفلاين" />
+    <meta name="twitter:description" content="المصحف، مواقيت الصلاة، بوصلة القبلة 3D، القراء، الأذكار، قصص الأنبياء بصوت هادئ، وكروت صدقة جارية." />
+    <meta name="twitter:image" content="/pwa-512x512.png" />
+    <meta name="theme-color" content="#0B4A38" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="آفاق السيرة" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <script>
+      window.__afaqDeferredPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__afaqDeferredPrompt = e;
+        window.dispatchEvent(new CustomEvent('afaq:install-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__afaqDeferredPrompt = null;
+        try { localStorage.setItem('afaq_pwa_installed', '1'); } catch (err) {}
+        window.dispatchEvent(new CustomEvent('afaq:installed'));
+      });
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "آفاق السيرة",
+        "alternateName": "Afaq Al-Seerah",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ar",
+        "isAccessibleForFree": true,
+        "description": "تطبيق إسلامي شامل يعمل أوفلاين يضم المصحف الشريف بالخط العثماني والتفسير، مواقيت الصلاة والأذان، بوصلة القبلة ثلاثية الأبعاد، السبحة الإلكترونية متعددة الأشكال، أكثر من 100 قارئ، إذاعة القرآن الكريم، الأذكار الصحيحة، أدعية وقصص الأنبياء بصوت هادئ، وكروت الإهداء والصدقة الجارية.",
+        "author": {
+          "@type": "Person",
+          "name": "Ahmed abohany"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F6F1E6] text-[#14251E] antialiased selection:bg-[#0B4A38]/20 selection:text-[#0B4A38]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

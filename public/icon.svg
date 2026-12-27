@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#145C46"/>
+      <stop offset="100%" stop-color="#0B3B2D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8D097"/>
+      <stop offset="50%" stop-color="#C89E4C"/>
+      <stop offset="100%" stop-color="#9E762C"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <g transform="translate(256 256)">
+    <!-- 8-point Islamic star -->
+    <rect x="-112" y="-112" width="224" height="224" rx="16" fill="none" stroke="url(#gold)" stroke-width="10" transform="rotate(0)"/>
+    <rect x="-112" y="-112" width="224" height="224" rx="16" fill="none" stroke="url(#gold)" stroke-width="10" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="88" fill="#0B3B2D" stroke="url(#gold)" stroke-width="5"/>
+    <!-- Crescent moon -->
+    <path d="M 18 -52 A 54 54 0 1 0 18 52 A 42 42 0 1 1 18 -52 Z" fill="url(#gold)"/>
+    <!-- 8-point small star -->
+    <path d="M 38 -22 L 42 -10 L 54 -6 L 42 -2 L 38 10 L 34 -2 L 22 -6 L 34 -10 Z" fill="#F6E9C8"/>
+  </g>
+</svg>
